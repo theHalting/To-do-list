@@ -42,10 +42,12 @@ input {
   flex: 1;
   border: none;
   outline: none;
+   min-width: 0; 
   background: transparent;
   padding: 10px;
 }
 button{
+  
   border: none;
   outline: none;
   padding: 16px 50px;
